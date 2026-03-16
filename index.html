@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <header>
+    <div class="logo"> E-Shop</div>
+    <input type="text" id="search" placeholder="Search for products..." />
+    <button class="search-btn" onclick="searchProduct()">Search</button>
+  </header>  
+  
+  <section class="banner">
+    <h1>Welcome to E-Shop</h1>
+    <p>Shop Smart • Save More • Go E-Shop </p>
+    <button onclick="scrollToProducts()">Explore Now</button>
+    <button id="theme-toggle"class="theme-btn">Dark Mode</button> 
+  </section>
+
+  
+  <section id="products">
+    <h2> Popular Products</h2>
+    <div class="product-grid">
+
+      <div class="card">
+        <img src="https://www.leafstudios.in/cdn/shop/files/1_6b54ff34-acdd-40e6-a08a-f2bfa33a1c7a_800x.png?v=1718706988" alt="Earbuds" />
+        <h3>Wireless Earbuds</h3>
+        <p>₹1499</p>
+        <a href="info.html">
+        <button onclick="buyNow('Wireless Earbuds')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtrypqkM6xtfRVXc8ScnhmJa03jtrGHmZVlA&s" alt="Smartwatch" />
+        <h3>Smart Watch</h3>
+        <p>₹2499</p>
+        <a href="info.html">
+        <button onclick="buyNow('Smart Watch')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCD5Ot_aCB_cprkfQmoduFVQU7DDLgQvj0RA&s" alt="Power Bank" />
+        <h3>Power Bank</h3>
+        <p>₹1099</p>
+        <a href="info.html">
+        <button onclick="buyNow('Power Bank')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://media.tatacroma.com/Croma%20Assets/Entertainment/Speakers%20and%20Media%20Players/Images/251614_0_ghxuff.png" alt="Bluetooth Speaker" />
+        <h3>Bluetooth Speaker</h3>
+        <p>₹999</p>
+        <a href="info.html">
+        <button onclick="buyNow('Bluetooth Speaker')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://www.nikkar.in/cdn/shop/files/Screenshot2025-03-31214924_1024x.png?v=1743441496" alt="Neckband" />
+        <h3>Neckband</h3>
+        <p>₹1499</p>
+        <a href="info.html">
+        <button onclick="buyNow('Power Bank')">Buy Now</button></a>
+      </div>
+
+       <div class="card">
+        <img src="https://www.portronics.com/cdn/shop/files/Artboard1_5f868df7-e28d-4e43-a42d-62be1fdb81b7.jpg?v=1722426514" alt="Neckband" />
+        <h3>Mobile Charger</h3>
+        <p>₹699</p>
+        <a href="info.html">
+        <button onclick="buyNow('Power Bank')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://www.portronics.com/cdn/shop/files/Image1_5067bdd1-4473-4933-a66d-edcb4d49409a.png?v=1720258592&width=1445" alt="Mouse"/>
+        <h3></h3>
+        <p>₹499</p>
+        <a href="info.html">
+        <button onclick="buyNow('Mouse')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://media.istockphoto.com/id/1341805328/vector/selfie-led-ring-light.jpg?s=612x612&w=0&k=20&c=Er_ZDm4_kLGqEg3bZsQXt5MOvwHq0wd9juzj09QbsEQ=" alt="Ringlight" />
+        <h3>Ringlight</h3>
+        <p>₹899</p>
+        <a href="info.html">
+        <button onclick="buyNow('Ringlight')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/CMS/CAtegory/Camera%20PCP/Brand%20wagon/mob/293x300_sony_iiqp55.jpg?tr=w-1000" alt="Camera" />
+        <h3>Camera</h3>
+        <p>₹50.000</p>
+        <a href="info.html">
+        <button onclick="buyNow('Camera')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKc88hA4q3CtSETSLxccLrpGHxkpaRX40GLQ&s" alt="Study Light" />
+        <h3>Study Light</h3>
+        <p>₹699</p>
+        <a href="info.html">
+        <button onclick="buyNow('Study Light')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://zebronics.com/cdn/shop/files/Zeb-KM2100-pic1.jpg?v=1745837478&width=2048" alt="Keybord" />
+        <h3>Keybord</h3>
+        <p>₹1299</p>
+        <a href="info.html">
+        <button onclick="buyNow('Keybord')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQl1WK83NRXX1LhGdojtC8y4RTdMY2JseFA&s" alt="Iron" />
+        <h3>Iron</h3>
+        <p>₹2999</p>
+        <a href="info.html">
+        <button onclick="buyNow('Iron')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61mcOyUlsTL.jpg" alt="Pendrive" />
+        <h3>Pendrive</h3>
+        <p>₹299</p>
+        <a href="info.html">
+        <button onclick="buyNow('Pendrive')">Buy Now</button></a>
+      </div>
+
+      <div class="card">
+        <img src="https://pctech.co.in/image/cache/catalog/Laptop%20Adaptors/DELL/Dell-45W-Original-Slim-Adapter-800x800.jpg" alt="Adapter" />
+        <h3>Adapter</h3>
+        <p>₹399</p>
+        <a href="info.html">
+        <button onclick="buyNow('Adapter')">Buy Now</button></a>
+      </div>
+    
+
+    </div>
+  </section>
+
+  
+  <footer>
+    <p> 2025 E-shop | Designed by Naman Makwana/Priyanka Sooryavanshi</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
